@@ -1,0 +1,1 @@
+import "./globals.css"; import Link from "next/link"; export default function RootLayout({ children }) { return <html lang="en"><body><nav className="p-4 border-b flex justify-between"><Link href="/">Home</Link><Link href="/create">Write Post</Link></nav><main className="p-6 max-w-5xl mx-auto">{children}</main></body></html>; }

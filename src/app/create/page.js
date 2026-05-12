@@ -1,0 +1,1 @@
+"use client"; export default function Create() { return <div><h1>Write a post (See README for full code)</h1></div>; }

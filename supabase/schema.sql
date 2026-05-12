@@ -1,0 +1,1 @@
+CREATE TABLE posts ( id UUID DEFAULT gen_random_uuid() PRIMARY KEY, title TEXT, content TEXT, image_url TEXT );
